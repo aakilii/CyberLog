@@ -1,0 +1,25 @@
+# Python environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & local secrets
+.env
+.env.*
+
+# Runtime CyberLog storages (auto-created by settings.ensure_directories)
+backend/data/raw_logs/
+backend/data/events/
+backend/data/integrity/
+backend/data/integrity_backup/
+backend/data/drain3_state.bin
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
